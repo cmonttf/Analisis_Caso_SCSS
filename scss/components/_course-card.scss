@@ -1,0 +1,102 @@
+body {
+
+    margin: 0;
+    background: $background;
+    font-family: $font-family;
+
+}
+
+.container {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+}
+
+.course-card {
+
+    width: 380px;
+
+    background: $white;
+
+    border-radius: $radius;
+
+    overflow: hidden;
+
+    box-shadow: $shadow;
+
+    &__image {
+
+        width: 100%;
+        display: block;
+
+    }
+
+    &__content {
+
+        padding: $spacing-md;
+
+    }
+
+    &__category {
+
+        color: $category;
+
+        font-size: .85rem;
+
+        font-weight: bold;
+
+    }
+
+    &__title {
+
+        margin: $spacing-sm 0;
+
+        color: $text-color;
+
+    }
+
+    &__description {
+
+        color: $secondary-text;
+
+        line-height: 1.5;
+
+    }
+
+    &__button {
+
+        margin-top: $spacing-md;
+
+        border: none;
+
+        padding: 12px 22px;
+
+        border-radius: 8px;
+
+        cursor: pointer;
+
+        font-size: 1rem;
+
+        transition: .3s;
+
+        &--primary {
+
+            background: $primary-color;
+
+            color: $white;
+
+            &:hover {
+
+                background: $primary-hover;
+
+            }
+
+        }
+
+    }
+
+}
